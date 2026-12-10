@@ -135,7 +135,7 @@ run `ur-encode list` and look for the "rebuildable" flag.
 | 0x40 / 64   | ACROSS_V4_DEPOSIT_V3        |                              |     ❌     |
 
 All the ✅ commands can be decoded and encoded. `V4_SWAP`, `V4_POSITION_MANAGER_CALL` and `EXECUTE_SUB_PLAN` can also
-be decoded, but they cannot be rebuilt from a decoded call (see "How to rebuild the calldata from a decoded call").
+be decoded/encoded, but they cannot be rebuilt from a decoded call (see "How to rebuild the calldata from a decoded call").
 
 
 ### Version Mapping
